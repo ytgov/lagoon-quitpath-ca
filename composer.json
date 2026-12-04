@@ -7,14 +7,40 @@
         {
             "type": "composer",
             "url": "https://packages.drupal.org/8"
-        },
-        {
-            "type": "vcs",
-            "url": "git@github.com:ytgov/lagoon-boutique-base-image.git"
         }
     ],
     "require": {
-        "ytgov/lagoon-boutique-base-image": "dev-prod",
+        "composer/installers": "^2.0.1",
+        "cweagans/composer-patches": "^1.7.3",
+        "drupal/addtoany": "^2.0.0",
+        "drupal/admin_toolbar": "^3.3.0",
+        "drupal/allowed_formats": "^2.0.0",
+        "drupal/better_exposed_filters": "^7.0.0-beta1",
+        "drupal/coder": "^8.3.17",
+        "drupal/color_field": "^3.0.0",
+        "drupal/easy_breadcrumb": "^2.0.9",
+        "drupal/field_group": "^3.4.0",
+        "drupal/fontawesome": "^2.24.0",
+        "drupal/image_effects": "^3.4.0",
+        "drupal/layout_paragraphs": "^2.1.1",
+        "drupal/link_attributes": "^2.1.0",
+        "drupal/linkit": "^7.0.3",
+        "drupal/matomo": "^1.21.0",
+        "drupal/menu_block": "^1.10.0",
+        "drupal/metatag": "^2.0.0",
+        "drupal/pathauto": "^1.11.0",
+        "drupal/redirect": "^1.8.0",
+        "drupal/schema_metatag": "^3.0.0",
+        "drupal/simplenews": "^4.0.0",
+        "drupal/svg_image_field": "^2.2.0-beta1",
+        "drupal/symfony_mailer": "^1.5",
+        "drupal/tmgmt": "^1.15.0",
+        "drupal/token": "^1.11.0",
+        "drupal/twig_tweak": "^3.2.0",
+        "drupal/views_bulk_operations": "^4.2.0",
+        "drupal/views_infinite_scroll": "^2.0.3",
+        "drush/drush": "^12.5",
+        "ext-simplexml": "*",
         "drupal/simple_menu_icons": "^3.1",
         "drupal/dependent_fields": "^1.0",
         "drupal/conditional_fields": "^4.0@alpha",
@@ -55,6 +81,12 @@
         },
         "enable-patching": true,
         "patches": {
+          "drupal/core": {
+            "Exposed filters get values from url when ajax is on": "https://www.drupal.org/files/issues/2024-08-23/drupal-3121172-34.patch"
+          },
+          "drupal/entity_reference_revisions": {
+            "Non-translatable fields can only be changed when updating the current revision": "https://www.drupal.org/files/issues/2024-01-15/3150084-35.patch"
+          },
           "drupal/paragraphs": {
             "paragraghs buttons do not appear if translated node": "https://www.drupal.org/files/issues/2026-08-25/2461695-285.patch"
           }
