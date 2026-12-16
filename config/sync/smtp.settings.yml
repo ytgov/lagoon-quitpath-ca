@@ -14,9 +14,8 @@ smtp_fromname: Quitpath
 smtp_client_hostname: ''
 smtp_client_helo: ''
 smtp_allowhtml: true
-smtp_test_address: info@quitpath.ca
 smtp_reroute_address: ''
-smtp_debugging: false
 smtp_debug_level: 1
 prev_mail_system: php_mail
 smtp_keepalive: false
+log_level: 3

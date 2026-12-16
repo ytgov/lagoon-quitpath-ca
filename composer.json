@@ -14,14 +14,14 @@
         "cweagans/composer-patches": "^1.7.3",
         "drupal/addtoany": "^2.0.0",
         "drupal/admin_toolbar": "^3.3.0",
-        "drupal/allowed_formats": "^2.0.0",
+        "drupal/allowed_formats": "^3.0",
         "drupal/better_exposed_filters": "^7.0.0-beta1",
         "drupal/coder": "^8.3.17",
         "drupal/color_field": "^3.0.0",
         "drupal/easy_breadcrumb": "^2.0.9",
-        "drupal/field_group": "^3.4.0",
+        "drupal/field_group": "^4.1",
         "drupal/fontawesome": "^2.24.0",
-        "drupal/image_effects": "^3.4.0",
+        "drupal/image_effects": "^4.0",
         "drupal/layout_paragraphs": "^2.1.1",
         "drupal/link_attributes": "^2.1.0",
         "drupal/linkit": "^7.0.3",
@@ -85,7 +85,7 @@
             "Exposed filters get values from url when ajax is on": "https://www.drupal.org/files/issues/2024-08-23/drupal-3121172-34.patch"
           },
           "drupal/entity_reference_revisions": {
-            "Non-translatable fields can only be changed when updating the current revision": "https://www.drupal.org/files/issues/2024-01-15/3150084-35.patch"
+            "Non-translatable fields can only be changed when updating the current revision": "https://git.drupalcode.org/-/project/19203/uploads/a41101903759d247f4d8732180dfdb98/entity_reference_revisions-3150084-77.patch"
           },
           "drupal/paragraphs": {
             "paragraghs buttons do not appear if translated node": "https://www.drupal.org/files/issues/2026-08-25/2461695-285.patch"
